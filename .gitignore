@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules/
+function.zip
+
+# secrets — never commit
+.env
+*.env
+*.pem
+.aws/
+wss-url.txt
+
+# local tool settings
+.claude/settings.local.json
+
+# private planning brief, kept local only
+CLAUDE.md
+
+# OS clutter
+.DS_Store
+Thumbs.db
